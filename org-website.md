@@ -24,13 +24,14 @@
 
 - React + Vite + TypeScript 技术栈
 - 可复用组件：OrgTree（组织结构树）、DepartmentCard（部门卡片）、RankTable（职级表）
-- 路由使用档案定义的名称（/qttech、/qtacademy、/qtalliance）
-- 部署：GitHub Pages + CDN（org.quanttide.com）
+- 路由使用档案定义的名称（/orgs/qttech、/orgs/qtacademy、/orgs/qtalliance、/orgs/qtinstitute）
+- 部署：OSS + CDN（lite.org.cloud.quanttide.com；原 org.quanttide.com 已下线）
 
 ### 发布
 
 - v0.1.1：实现四个页面（首页、公司、实训基地、联盟）
 - v0.1.2：删除关联章节，调整导航顺序（联盟、公司、实训基地）
+- 承办改组（2026-12）：qtorg 站点整体迁入 qtcloud-org 的 lite（`src/lite`），发布走 `lite/*` tag
 
 ## 建设路径
 
